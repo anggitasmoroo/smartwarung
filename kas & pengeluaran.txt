@@ -1,0 +1,50 @@
+========================================
+DATA INPUT KAS & PENGELUARAN HARIAN
+SMART WARUNG
+========================================
+
+1. MODAL AWAL (OPENING)
+- Jenis Transaksi : OPENING
+- Kategori        : Modal Laci
+- Nominal         : 200000
+- Keterangan      : Uang kembalian shift pagi
+
+----------------------------------------
+
+2. KAS KELUAR (OUT) - PENGELUARAN
+
+[A] Bahan Mendoan Hangat
+- Jenis Transaksi : OUT
+- Kategori        : Belanja Bahan
+- Nominal         : 55000
+- Keterangan      : Tempe 2 papan, tepung terigu 1kg, daun bawang & bumbu mendoan
+
+[B] Bahan Nasi Goreng & Mie Goreng
+- Jenis Transaksi : OUT
+- Kategori        : Belanja Bahan
+- Nominal         : 95000
+- Keterangan      : Beras 5kg, telur 1kg, mie telur 2 bungkus, ayam suwir & kecap
+
+[C] Bahan Es Teh & Kopi Hitam
+- Jenis Transaksi : OUT
+- Kategori        : Belanja Bahan
+- Nominal         : 35000
+- Keterangan      : Gula pasir 1kg, teh tubruk 1 pack, kopi bubuk 1 bungkus
+
+[D] Es Batu
+- Jenis Transaksi : OUT
+- Kategori        : Operasional
+- Nominal         : 20000
+- Keterangan      : Es batu kristal 2 kantong
+
+[E] Gas LPG
+- Jenis Transaksi : OUT
+- Kategori        : Operasional
+- Nominal         : 22000
+- Keterangan      : Gas LPG 3kg (1 tabung)
+
+----------------------------------------
+CATATAN:
+- IN (Kas Masuk) otomatis tercatat dari pembayaran pesanan cash.
+- Riwayat kas tidak perlu diedit kasir; jika salah input, buat transaksi koreksi baru.
+========================================
